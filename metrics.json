@@ -1,0 +1,6 @@
+{
+  "from_scratch_numpy_nn_test_accuracy": 0.9694444444444444,
+  "sklearn_mlp_test_accuracy": 0.9666666666666667,
+  "architecture": "64 -> 64 -> 32 -> 10, ReLU + softmax",
+  "epochs": 60
+}
